@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title class="heading">Portefølje</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="https://kit.fontawesome.com/6ccba3e835.js" crossorigin="anonymous"></script>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav>
+  <ul class="inter">
+        <li class="nav">
+        <a  href="/html/index.html">Home</a>
+    </li>
+        <li class="nav">
+        <a href="/html/about.html">About</a> 
+    </li>
+        <li class="nav">
+        <a href="/html/projects.html">Projects</a> 
+    </li>
+        <li class="nav">
+        <a href="/html/contact.html">Contact</a>
+    </li>
+  </ul>
+</nav>
+
+<div id="scrollarrow" onclick="scrollToSection('projectgrid')">
+  <i class="fa-solid fa-arrow-up arrow-inner"></i>
+</div>
+
+<section id="projects">
+<div id="gridcenter">
+<section id="projectgrid">
+  <div class="griditem" id="pythonflask" onclick="scrollToSection('projflask')">
+    <img id="flaskimg" src="/copy file/Flask website.png" alt="image of flask website">
+    <div class="gridtxt">Booking-site with flask</div>
+  </div>
+  <div class="griditem" id="scratch" onclick="scrollToSection('projscratch')">
+    <img id="scratchlogo" src="/copy file/scratch logo.png" alt="scratch logo">
+    <i class="fa-solid fa-trophy" id="trophy"></i>
+    <div class="gridtxt">Scratch Competition</div>
+  </div>
+  <div class="griditem" id="APIapp" onclick="scrollToSection('projAPI')">
+    <img id="enturimg" src="/copy file/entur logo.jpg" alt="entur logo">
+    <div class="gridtxt">EN-TUR API App</div>
+  </div>
+  <div class="griditem" id="pokerspill" onclick="scrollToSection('projpoker')">
+    <img id="pokerimg" src="/copy file/Christmas poker.png" alt="python code at an angle">
+    <div class="gridtxt">Poker-game in Python</div>
+  </div>
+</section>
+
+
+
+</div>
+
+
+
+  <div class="graybox project" id="projflask">
+    <div class="title projitem">Booking-site made with Python Flask</div>
+    <img class="projitem" id="flaskimgd" src="/copy file/Flask website.png" alt="Python flask website">
+    <div class="projecttxt projitem">I made a booking-site for a hypothetical
+  gaming-convention using Python flask, 
+  HTML, CSS and a little JavaScript.
+  You could enter information and book 
+  specific seats, that was stored in a txt file.
+  GitHub repository: 
+  <a class="projlink" href="https://github.com/WarpedTaters/Re-spawn-YFF-3"> https://github.com/WarpedTaters/Re-spawn-YFF-3</a>
+  </div></div>
+  <div class="project" id="projscratch">
+    <div class="title projitem">Scratch game competiton</div>
+    <img class="projitem" id="scratchimgd" src="/copy file/scratch game.png" alt="scratch game">
+    <div class="projecttxt projitem">My school hosted a small game making competition at IM.
+  The game me and my teammate made won “Best-completed”, the
+  game itself isn’t very complex, but we only had around 3-4 hours to
+  complete it. This is just an example of how I can make quick and
+  efficient code and system.
+  </div></div>
+  <div class="graybox project" id="projAPI">
+    <div class="title projitem">Busstop app using EN-TUR API</div>
+    <img class="projitem" id="APIimgd" src="/copy file/API-kjøring.png" alt="Python flask website">
+    <div class="projecttxt projitem">Here is an example of the output of the app i made.
+  Essentially, it would just check the bus stops near 
+  my school to see when they left. This was completed
+  on its own in one day. I thought I would Include it as
+  it shows that I’m a quick-learner, I learnt how to use 
+  the API for EN-TUR in a single day that uses 
+  a very confusing system and syntax. Github Repository:
+  <a class="projlink" href="https://github.com/WarpedTaters/EnturAPIapp.git"> https://github.com/WarpedTaters/EnturAPIapp.git</a>
+  </div></div>
+  <div class="project" id="projpoker">
+    <div class="title projitem">Christmas-themed poker game</div>
+    <img class="projitem" id="pokerimgd" src="/copy file/Christmas poker.png" alt="code at an angle">
+    <div class="projecttxt projitem">Here you can see some of the code of the game i made.
+  This game was made fully function in one day, though with AI
+  assisted code. In general I try to limit my use of AI so I can
+  improve and learn the skills well on my own, but I can still
+  use it to code. I am able to use AI to improve my work efficiency
+  but its important to me that I’m able to understand it as well. Github Repository:
+  <a class="projlink" href="https://github.com/WarpedTaters/EnturAPIapp.git"> https://github.com/WarpedTaters/EnturAPIapp.git</a>
+  </div></div>
+</section>
+
+
+
+<script src="/javascript.js"></script>
+</body>
+</html>

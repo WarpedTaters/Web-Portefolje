@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title class="heading">Portefølje</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="https://kit.fontawesome.com/6ccba3e835.js" crossorigin="anonymous"></script>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav>
+  <ul>
+        <li class="nav">
+        <a  href="/html/index.html">Home</a>
+    </li>
+        <li class="nav">
+        <a href="/html/about.html">About</a> 
+    </li>
+        <li class="nav">
+        <a href="/html/projects.html">Projects</a> 
+    </li>
+        <li class="nav">
+        <a href="/html/contact.html">Contact</a>
+    </li>
+  </ul>
+</nav>
+
+<div id="testing">
+<div class="sidebyside" id="aboutintro">
+  <div id="abouttxtbutton">
+    <div id="aboutme" class="title">About me</div>
+    <div id="aboutinfo" class="info">I’m a 16 year old who goes to Åssiden 
+Vidregående for IM (Information technology 
+and media production). 
+I specialize in back-end development and logic,
+as I think quite logically person and good at 
+problem solving.
+Python is the language I’m the most skilled in, 
+but I also know C#, JavaScript, HTML and CSS.</div>
+    <div id="aboutbuttons">
+      <div id="Skillsbutton" class="aboutbutton white" onclick="scrollToSection('myskills')"> My Skills</div>
+      <div id="Interestsbutton" class="aboutbutton white" onclick="scrollToSection('myinterests')">My Interests</div>
+    </div>
+  </div>
+  <img src="/copy file/svart-hvit.png" class="me">
+
+</div>
+</div>
+
+<div id="scrollarrowab" onclick="scrollToSection('aboutintro')">
+  <i class="fa-solid fa-arrow-up"></i>
+</div>
+
+<div id="myskills">
+  <div class="title">My Skills</div>
+  <ul id="tableoskills">
+    <li class="bar" id="bar1">
+      <div class="prosent">90%</div>
+      <div class="prosenttext">Python</div>
+    </li>
+    <li class="bar" id="bar2">
+      <div class="prosent">60%</div>
+      <div class="prosenttext">C#</div>
+    </li>
+    <li class="bar" id="bar3">
+      <div class="prosent">30%</div>
+      <div class="prosenttext">Javascript</div>
+    </li>
+    <li class="bar" id="bar4">
+      <div class="prosent">60%</div>
+      <div class="prosenttext">CSS & HTML</div>
+    </li>
+    <li class="bar" id="bar5">
+      <div class="prosent">80%</div>
+      <div class="prosenttext">Problem Solving</div>
+    </li>
+    <li class="bar" id="bar6">
+      <div class="prosent">20%</div>
+      <div class="prosenttext">SQL</div>
+    </li>
+  </ul>
+  <div id="skillinfo" class="white info">I feel confident in my programming abilities, combined with that I’m a quick
+learner, I find that my skills within languages like Python are easy to apply 
+when learning new languages. 
+In general I’m feel pretty confident in my abilities to work efficiently and
+problem-solve, which lends well to programming.
+<br><br>
+My abilities when it comes to things such as design though, are limited. 
+I’m trying to improve my abilities when it comes to things like design, UI and 
+in general user experience.
+  </div>
+
+</div>
+
+<div id="myinterests">
+  <div class="title">My Interests</div>
+  <div id="myinteresttxt">
+    <ul id="funfacts" class="undertitle white">  Some fun facts: 
+      <li>I’m a massive nerd</li> 
+      <li>I’m a bit obsessed with Dungeons and  Dragons </li>
+      <li>I love board- and video games </li>
+      <li>I enjoy making games</li>
+    </ul>
+    <div id="intereststext">
+      <div class="undertitle">How my Interests got me 
+where I am today</div> <br> <br>
+      <div class="info">I originally started programming
+in scratch 7 years ago cause I 
+wanted to learn how to make 
+games. It’s that desire and interest
+which has got me to where I am
+now. I discovered a bit of a talent
+for coding and that its something I
+enjoy. From there i got interested in Python which only improved my abilities.</div>
+
+    </div>
+  </div>
+  
+</div>
+
+
+<script src="/javascript.js"></script>
+</body>
+</html>
